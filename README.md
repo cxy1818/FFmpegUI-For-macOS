@@ -2,8 +2,6 @@
 
 [![macOS Release](https://img.shields.io/github/v/release/cxy1818/FFmpegFreeUI-macOS?label=macOS%20Release&color=2ec4b6)](https://github.com/cxy1818/FFmpegFreeUI-macOS/releases/latest) [![License](https://img.shields.io/github/license/cxy1818/FFmpegFreeUI-macOS?label=License)](LICENSE.txt) [![Platform](https://img.shields.io/badge/platform-macOS%2014%2B%20%7C%20Apple%20Silicon-black)](#下载安装) [![Upstream](https://img.shields.io/badge/upstream-Lake1059%2FFFmpegFreeUI-blue)](https://github.com/Lake1059/FFmpegFreeUI)
 
-<img src="macOS/Resources/AppIcon.png" width="100" />
-
 # FFmpegFreeUI macOS（3FUI macOS 原生重写版）
 
 > **这是非官方 macOS 重写版，不是源项目的 Windows 版本。**
@@ -38,6 +36,8 @@ xattr -dr com.apple.quarantine /Applications/FFmpegFreeUI.app
 > 目前没有 Apple Developer Program 账号，因此无法进行 Developer ID 签名与 notarytool 公证；仓库已经准备好 `macOS/Scripts/sign-notarize.sh`，拥有证书的维护者可直接签名、公证并制作正式分发镜像。
 
 **开箱即用**：`.app` 内置 FFmpeg 9.1、ffprobe 与所需的动态库，不依赖 Homebrew、不需要单独安装解码器/编码器，也不联网、不收集任何遥测。
+
+> **图标说明**：本仓库与安装包不包含上游 3FUI 图标，应用使用 macOS 默认应用图标。
 
 ## 界面截图
 

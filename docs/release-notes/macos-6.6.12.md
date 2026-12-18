@@ -38,7 +38,7 @@
 **SHA-256**
 
 ```text
-4152968c7fe2d4ac411fe9a4b378e8591cf53319be16e7445b8417e1cd77419a  FFmpegFreeUI-macOS-6.6.12-arm64.dmg
+6c114beb7f70d729dac9d7891e98a14741a8ec73669005183785a076cddd83a2  FFmpegFreeUI-macOS-6.6.12-arm64.dmg
 ```
 
 校验命令：
@@ -48,6 +48,8 @@ shasum -a 256 FFmpegFreeUI-macOS-6.6.12-arm64.dmg
 ```
 
 **系统要求**：Apple Silicon Mac（arm64，M1 / M2 / M3 / M4 等），macOS 14 Sonoma 或更新版本；不支持 Intel Mac。应用已内置 FFmpeg 9.1 / ffprobe 与全部核心动态库，无需安装 Homebrew 或额外解码器。
+
+> **修订说明**：安装包与源码仓库已移除上游 3FUI 图标，应用改用 macOS 默认应用图标；上面的 SHA-256 对应移除图标后重新生成的镜像。
 
 ## ⚠️ 首次打开（重要）
 

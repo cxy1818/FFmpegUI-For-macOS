@@ -51,20 +51,8 @@ else
   echo "      运行 Scripts/fetch-ffmpeg.sh 或 Scripts/build-ffmpeg.sh 后再构建即可内置。"
 fi
 
-# App icon (reuse the upstream PNG and build a complete .icns).
-ICON_SRC="$ROOT/Resources/AppIcon.png"
-if [ -f "$ICON_SRC" ] && command -v iconutil >/dev/null 2>&1; then
-  ICONSET="$DIST_DIR/AppIcon.iconset"
-  rm -rf "$ICONSET"
-  mkdir -p "$ICONSET"
-  for size in 16 32 128 256 512; do
-    sips -z "$size" "$size" "$ICON_SRC" --out "$ICONSET/icon_${size}x${size}.png" >/dev/null
-    double=$((size * 2))
-    sips -z "$double" "$double" "$ICON_SRC" --out "$ICONSET/icon_${size}x${size}@2x.png" >/dev/null
-  done
-  iconutil -c icns "$ICONSET" -o "$CONTENTS/Resources/AppIcon.icns" >/dev/null
-  rm -rf "$ICONSET"
-fi
+# No bundled custom app icon: the upstream 3FUI icon has been removed from
+# this macOS-only repository. macOS shows the standard generic application icon.
 
 VERSION="6.6.12"
 BUILD_NUMBER="1"
@@ -79,8 +67,6 @@ cat > "$CONTENTS/Info.plist" <<PLIST
     <string>FFmpegFreeUI</string>
     <key>CFBundleExecutable</key>
     <string>FFmpegFreeUI</string>
-    <key>CFBundleIconFile</key>
-    <string>AppIcon</string>
     <key>CFBundleIdentifier</key>
     <string>top.ffmpegfreeui.mac</string>
     <key>CFBundleInfoDictionaryVersion</key>
