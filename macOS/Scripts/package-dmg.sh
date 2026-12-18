@@ -45,7 +45,7 @@ FFmpegFreeUI macOS ${VERSION} — 首次启动说明
 
 这是 FFmpegFreeUI（3FUI）的非官方 macOS 原生 Swift 重写版。
 源项目：https://github.com/Lake1059/FFmpegFreeUI （Windows 原版，MIT，感谢原作者与贡献者）
-本仓库：https://github.com/cxy1818/FFmpegFreeUI-macOS
+本仓库：https://github.com/cxy1818/FFmpegUI-For-macOS
 
 安装
 ----

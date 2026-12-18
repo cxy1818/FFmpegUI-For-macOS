@@ -1,6 +1,6 @@
-上游官网 https://ffmpegfreeui.top ｜ 上游仓库 [Lake1059/FFmpegFreeUI](https://github.com/Lake1059/FFmpegFreeUI) ｜ 本仓库仅包含 macOS 原生重写版：[cxy1818/FFmpegFreeUI-macOS](https://github.com/cxy1818/FFmpegFreeUI-macOS)
+上游官网 https://ffmpegfreeui.top ｜ 上游仓库 [Lake1059/FFmpegFreeUI](https://github.com/Lake1059/FFmpegFreeUI) ｜ 本仓库仅包含 macOS 原生重写版：[cxy1818/FFmpegUI-For-macOS](https://github.com/cxy1818/FFmpegUI-For-macOS)
 
-[![macOS Release](https://img.shields.io/github/v/release/cxy1818/FFmpegFreeUI-macOS?label=macOS%20Release&color=2ec4b6)](https://github.com/cxy1818/FFmpegFreeUI-macOS/releases/latest) [![License](https://img.shields.io/github/license/cxy1818/FFmpegFreeUI-macOS?label=License)](LICENSE.txt) [![Platform](https://img.shields.io/badge/platform-macOS%2014%2B%20%7C%20Apple%20Silicon-black)](#下载安装) [![Upstream](https://img.shields.io/badge/upstream-Lake1059%2FFFmpegFreeUI-blue)](https://github.com/Lake1059/FFmpegFreeUI)
+[![macOS Release](https://img.shields.io/github/v/release/cxy1818/FFmpegUI-For-macOS?label=macOS%20Release&color=2ec4b6)](https://github.com/cxy1818/FFmpegUI-For-macOS/releases/latest) [![License](https://img.shields.io/github/license/cxy1818/FFmpegUI-For-macOS?label=License)](LICENSE.txt) [![Platform](https://img.shields.io/badge/platform-macOS%2014%2B%20%7C%20Apple%20Silicon-black)](#下载安装) [![Upstream](https://img.shields.io/badge/upstream-Lake1059%2FFFmpegFreeUI-blue)](https://github.com/Lake1059/FFmpegFreeUI)
 
 # FFmpegFreeUI macOS（3FUI macOS 原生重写版）
 
@@ -8,11 +8,11 @@
 >
 > 本项目基于 [Lake1059/FFmpegFreeUI](https://github.com/Lake1059/FFmpegFreeUI)（MIT）的专业压制理念、预设系统、编码器数据库与工作流，使用 **Swift 6 + SwiftUI + AppKit** 将界面与系统集成重写为原生 macOS 应用，面向 **Apple Silicon（arm64）与 macOS 14 Sonoma 及以上**。
 >
-> 源项目是 Windows 上的旗舰级 FFmpeg 专业交互外壳（WinForms + LakeUI + DirectX）。macOS 版**不是** Lake1059 的官方发行版，也不由原作者维护；它是社区贡献的非官方移植。**衷心感谢 Lake1059 与 FFmpegFreeUI 全体贡献者**开源了如此完整、专业、慷慨的 MIT 项目，让 macOS 用户也能拥有同一套面向进阶用户的编码工作流。请把 macOS 版的问题反馈到[本仓库 Issues](https://github.com/cxy1818/FFmpegFreeUI-macOS/issues)，不要去打扰上游作者。
+> 源项目是 Windows 上的旗舰级 FFmpeg 专业交互外壳（WinForms + LakeUI + DirectX）。macOS 版**不是** Lake1059 的官方发行版，也不由原作者维护；它是社区贡献的非官方移植。**衷心感谢 Lake1059 与 FFmpegFreeUI 全体贡献者**开源了如此完整、专业、慷慨的 MIT 项目，让 macOS 用户也能拥有同一套面向进阶用户的编码工作流。请把 macOS 版的问题反馈到[本仓库 Issues](https://github.com/cxy1818/FFmpegUI-For-macOS/issues)，不要去打扰上游作者。
 
 ## 下载安装
 
-前往 **[Releases](https://github.com/cxy1818/FFmpegFreeUI-macOS/releases/latest)** 下载：
+前往 **[Releases](https://github.com/cxy1818/FFmpegUI-For-macOS/releases/latest)** 下载：
 
 | 文件 | 说明 |
 |---|---|

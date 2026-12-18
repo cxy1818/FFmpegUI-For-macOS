@@ -4,7 +4,7 @@
 >
 > 这是基于 [Lake1059/FFmpegFreeUI](https://github.com/Lake1059/FFmpegFreeUI) 的**社区非官方 macOS 原生重写版**，不是源项目的官方 Windows 发行版，也不由 Lake1059 维护。
 >
-> 衷心感谢 **Lake1059** 与 FFmpegFreeUI 全体贡献者开源了如此专业、完整的 MIT 项目。macOS 版的编码器说明、预设理念、参数分组、队列自恢复思路与集成工具规划都直接受益于源项目。请通过[上游仓库](https://github.com/Lake1059/FFmpegFreeUI)与[上游官网](https://ffmpegfreeui.top)支持原作者；macOS 版的问题请反馈到[本仓库 Issues](https://github.com/cxy1818/FFmpegFreeUI-macOS/issues)。
+> 衷心感谢 **Lake1059** 与 FFmpegFreeUI 全体贡献者开源了如此专业、完整的 MIT 项目。macOS 版的编码器说明、预设理念、参数分组、队列自恢复思路与集成工具规划都直接受益于源项目。请通过[上游仓库](https://github.com/Lake1059/FFmpegFreeUI)与[上游官网](https://ffmpegfreeui.top)支持原作者；macOS 版的问题请反馈到[本仓库 Issues](https://github.com/cxy1818/FFmpegUI-For-macOS/issues)。
 
 ## 🖼️ 界面截图
 
@@ -12,19 +12,19 @@
 
 ### 准备文件
 
-![macOS 版准备文件页面](https://raw.githubusercontent.com/cxy1818/FFmpegFreeUI-macOS/main/docs/screenshots/macos-prepare-files.png)
+![macOS 版准备文件页面](https://raw.githubusercontent.com/cxy1818/FFmpegUI-For-macOS/main/docs/screenshots/macos-prepare-files.png)
 
 *原生三栏界面：左侧导航、中央拖放区、右侧实时命令预览。*
 
 ### 参数面板
 
-![macOS 版参数面板](https://raw.githubusercontent.com/cxy1818/FFmpegFreeUI-macOS/main/docs/screenshots/macos-parameter-panel.png)
+![macOS 版参数面板](https://raw.githubusercontent.com/cxy1818/FFmpegUI-For-macOS/main/docs/screenshots/macos-parameter-panel.png)
 
 *参数分组与 VideoToolbox 硬件 HEVC 设置；改动即时反映到命令预览。*
 
 ### 性能监控
 
-![macOS 版性能监控](https://raw.githubusercontent.com/cxy1818/FFmpegFreeUI-macOS/main/docs/screenshots/macos-performance.png)
+![macOS 版性能监控](https://raw.githubusercontent.com/cxy1818/FFmpegUI-For-macOS/main/docs/screenshots/macos-performance.png)
 
 *Apple M1 的 CPU、内存与 GPU 原生采样；不安装内核扩展或提权辅助程序。*
 
@@ -38,7 +38,7 @@
 **SHA-256**
 
 ```text
-6c114beb7f70d729dac9d7891e98a14741a8ec73669005183785a076cddd83a2  FFmpegFreeUI-macOS-6.6.12-arm64.dmg
+025c70a8549de9a1f5565008295243fcaa95a0f3ff45ca50059b1746d4167376  FFmpegFreeUI-macOS-6.6.12-arm64.dmg
 ```
 
 校验命令：
@@ -150,8 +150,8 @@ DMG 内附有离线版 `首次启动说明（必读）.txt`。仓库已提供 `m
 
 ## 🔗 相关链接
 
-- **macOS 版本仓库**：<https://github.com/cxy1818/FFmpegFreeUI-macOS>
-- **macOS 版详细文档**：<https://github.com/cxy1818/FFmpegFreeUI-macOS/blob/main/macOS/README.md>
-- **问题反馈（macOS 版）**：<https://github.com/cxy1818/FFmpegFreeUI-macOS/issues>
+- **macOS 版本仓库**：<https://github.com/cxy1818/FFmpegUI-For-macOS>
+- **macOS 版详细文档**：<https://github.com/cxy1818/FFmpegUI-For-macOS/blob/main/macOS/README.md>
+- **问题反馈（macOS 版）**：<https://github.com/cxy1818/FFmpegUI-For-macOS/issues>
 - **上游源项目**：<https://github.com/Lake1059/FFmpegFreeUI> ｜ <https://ffmpegfreeui.top>
 - **对应上游版本**：3FUI 6.6.12 <https://github.com/Lake1059/FFmpegFreeUI/releases/tag/6.6.12>
