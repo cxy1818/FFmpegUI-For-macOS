@@ -1,0 +1,66 @@
+FFmpegFreeUI for macOS — 第三方组件与许可说明
+================================================
+
+FFmpegFreeUI 自身代码（包括 macOS 目录下的 Swift 重写代码）采用 MIT 许可，
+全文见根目录 LICENSE.txt。
+
+macOS 版不包含、不加载、不链接以下 Windows 专有组件：
+  - LakeUI（GPL-3.0-only，DirectX 界面渲染框架）
+  - WinForms / WPF / .NET Windows Desktop Runtime
+  - Microsoft-WindowsAPICodePack-Shell
+  - LibreHardwareMonitorLib / System.Management
+  - Vortice.Direct2D1 / Direct3D11 / Direct3D12 / DirectComposition
+本项目也没有引入任何第三方 Swift Package。
+
+FFmpeg（独立可执行程序）
+------------------------
+FFmpegFreeUI 不把 FFmpeg 代码链接进应用，而是以独立子进程方式调用 ffmpeg /
+ffprobe。FFmpeg 的许可取决于构建选项：
+
+  - 若构建启用了 x264、x265 等 GPL 组件（Scripts/build-ffmpeg.sh 与
+    Scripts/fetch-ffmpeg.sh 的默认配置），FFmpeg 整体按 GPL 分发。
+  - 随 .app 分发时，必须在发布物中附带：
+      1. 所用 FFmpeg 的完整对应源码（或书面源码获取方式）；
+      2. 构建脚本、版本号与校验值（Helpers/FFMPEG-BUILD-INFO.txt）；
+      3. GPL/LGPL 许可全文（打包后位于 Contents/Resources/FFmpegLicenses）；
+      4. 第三方库的许可声明。
+  - FFmpeg 项目主页与源码：https://ffmpeg.org/
+  - FFmpeg 许可说明：https://ffmpeg.org/legal.html
+
+Scripts/build-ffmpeg.sh 默认启用的第三方库（通过 Homebrew 安装）大致包括：
+  x264            GPL-2.0-or-later（或商业许可）
+  x265            GPL-2.0-or-later（或商业许可）
+  SVT-AV1         BSD-3-Clause
+  libaom          BSD-2-Clause
+  libvpx          BSD-3-Clause
+  Opus            BSD-3-Clause
+  LAME            LGPL-2.0-or-later
+  libvorbis       BSD-3-Clause
+  libass          ISC
+  FreeType        FTL / GPL-2.0-or-later
+  HarfBuzz        MIT
+  FriBidi         LGPL-2.1-or-later
+  Fontconfig      MIT 风格许可
+  libwebp         BSD-3-Clause
+  zimg            BSD-2-Clause
+具体版本、版权人与完整条款以实际构建时各组件源码/公式中的许可文件为准。
+
+Scripts/fetch-ffmpeg.sh 直接复制 Homebrew 已安装的 FFmpeg 及其递归依赖
+（本仓库验证时共 19 个 dylib）。测试时的依赖包括但不限于：FFmpeg 自带库
+（libavcodec/libavformat/libavfilter/libavutil/libswresample/libswscale/
+libavdevice，LGPL/GPL 取决于配置）、x264、x265、SVT-AV1、libvpx、libvmaf、
+dav1d、libopus、LAME、mpg123、liblzma、OpenSSL。发布前请运行构建后的 .app，
+在 Contents/Resources/FFmpegLicenses 中附上对应公式的 COPYING 文件与 FFmpeg
+源码归档/获取说明。
+
+Apple 系统框架
+--------------
+应用与 FFmpeg 使用 macOS 自带的系统框架/库（SwiftUI、AppKit、Foundation、
+VideoToolbox、AudioToolbox、CoreMedia、CoreVideo、CoreAudio 等）。这些组件
+随 macOS 提供，受 Apple 的软件许可条款约束，不属于本仓库再分发内容。
+
+上游版本说明
+------------
+macOS 版工作流、编码器描述与预设思想源自 FFmpegFreeUI（MIT）。根目录的
+THIRD-PARTY-NOTICES.txt 描述的是 Windows VB.NET 版本的依赖，不适用于本目录
+生成的 .app；macOS 发布物请以本文件为准。
